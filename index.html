@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Purrfect Bags</title>
+<meta name="description" content="Purrfect Bags — seguici su Instagram">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg: #FBF3EE;
+    --card: #FFFFFF;
+    --ink: #2B2320;
+    --ink-soft: #6B5F58;
+    --accent: #C9856B;
+    --accent-ink: #FFFFFF;
+    --ring: rgba(43,35,32,0.08);
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #1B1613;
+      --card: #262019;
+      --ink: #F3EAE2;
+      --ink-soft: #C9BBB1;
+      --accent: #E0A084;
+      --accent-ink: #241914;
+      --ring: rgba(255,255,255,0.08);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #1B1613;
+    --card: #262019;
+    --ink: #F3EAE2;
+    --ink-soft: #C9BBB1;
+    --accent: #E0A084;
+    --accent-ink: #241914;
+    --ring: rgba(255,255,255,0.08);
+  }
+  *{ box-sizing: border-box; }
+  html,body{ margin:0; }
+  body{
+    min-height:100dvh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding: 32px 20px;
+  }
+  .card{
+    width:100%;
+    max-width: 420px;
+    background: var(--card);
+    border-radius: 28px;
+    padding: 44px 32px 36px;
+    text-align:center;
+    box-shadow: 0 1px 2px var(--ring), 0 20px 60px -20px rgba(43,35,32,0.25);
+  }
+  .paw{
+    font-size: 42px;
+    line-height:1;
+    margin-bottom: 14px;
+  }
+  h1{
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(28px, 6vw, 36px);
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  p.tagline{
+    margin: 0 0 32px;
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .cta{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    padding: 15px 20px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration:none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 10px 24px -10px rgba(201,133,107,0.55);
+  }
+  .cta:active{ transform: scale(0.98); }
+  .cta svg{ width:20px; height:20px; flex-shrink:0; }
+  .handle{
+    margin-top: 20px;
+    color: var(--ink-soft);
+    font-size: 13px;
+  }
+  footer{
+    margin-top: 28px;
+    color: var(--ink-soft);
+    font-size: 12px;
+    opacity: 0.7;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="paw" aria-hidden="true">🐾</div>
+    <h1>Purrfect Bags</h1>
+    <p class="tagline">Scopri le novità, guarda dietro le quinte e resta aggiornato: siamo su Instagram.</p>
+    <a class="cta" href="https://www.instagram.com/purrfectbags/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="4.6" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/>
+      </svg>
+      Seguici su Instagram
+    </a>
+    <div class="handle">@purrfectbags</div>
+    <footer>purrfect.it</footer>
+  </main>
+</body>
+</html>
